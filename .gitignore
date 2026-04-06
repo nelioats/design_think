@@ -1,0 +1,32 @@
+# Arquivos de edição (Photoshop, etc.)
+*.psd
+*.ai
+*.xd
+*.fig
+
+# Arquivos de backup e temporários
+*.bak
+*.tmp
+*~
+*.swp
+*.swo
+
+# Cópias desnecessárias
+* - Copia.*
+* - Copy.*
+
+# Dependências / ambientes
+node_modules/
+.env
+.env.*
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
